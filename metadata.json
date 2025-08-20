@@ -1,5 +1,5 @@
 {
-    "uuid": "ttywatcher@aleksmarcelo",
+    "uuid": "ttywatcher@aleks",
     "name": "TTY Watcher",
     "description": "Shows connected ttyACM, ttyUSB, and stlink devices.",
     "icon": "tty",

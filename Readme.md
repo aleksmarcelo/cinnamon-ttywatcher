@@ -15,7 +15,7 @@ In the image above, you can see the applet in action, displaying the connected d
 
 1. Download the applet from the Cinnamon applet repository (coming soon) or from this repository.
 2. Extract the downloaded archive.
-3. Copy the extracted folder to the Cinnamon applets directory (`~/.local/share/cinnamon/applets/`).
+3. Copy the extracted folder to the Cinnamon applets directory (`~/.local/share/cinnamon/applets/ttywatcher@aleks`).
 4. Open the Cinnamon applets settings.
 5. Find "TTY Watcher" in the list of available applets.
 6. Drag and drop the applet to the desired location on your panel.
