@@ -1,0 +1,7 @@
+{
+    "uuid": "ttywatcher@aleksmarcelo",
+    "name": "TTY Watcher",
+    "description": "Shows connected ttyACM, ttyUSB, and stlink devices.",
+    "icon": "tty",
+    "max-instances": -1
+}
